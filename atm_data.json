@@ -1,0 +1,6 @@
+{
+    "name": "John Doe",
+    "pin": 1234,
+    "balance": 10000.0,
+    "transactions": []
+}
